@@ -1,0 +1,144 @@
+---
+import { Image, getImage } from 'astro:assets';
+import Layout from '../layouts/Layout.astro';
+import RichText from './RichText.astro';
+import { locales, translations, type Locale } from '../data/locales';
+import proj1 from '../assets/images/proj1.png';
+import proj2 from '../assets/images/proj2.png';
+import proj3 from '../assets/images/proj3-1.png';
+import proj4 from '../assets/images/proj4.png';
+import proj5 from '../assets/images/proj5.png';
+import proj6 from '../assets/images/proj6.png';
+import proj7 from '../assets/images/proj7.png';
+import proj8 from '../assets/images/proj8.png';
+import idPhoto from '../assets/images/ID_Photo.jpg';
+import wtuLogo from '../assets/images/wtu-logo.svg?url';
+
+interface Props {
+    lang: Locale;
+}
+
+const { lang } = Astro.props;
+const t = translations[lang];
+const projects = [
+    { title: t['project1-title'], date: t['project1-date'], description: t['project1-desc'], image: proj1 },
+    { title: t['project2-title'], date: t['project2-date'], description: t['project2-desc'], image: proj2 },
+    { title: t['project3-title'], description: t['project3-desc'], image: proj3 },
+    { title: t['project4-title'], description: t['project4-desc'], image: proj4 },
+    { title: t['project5-title'], description: t['project5-desc'], image: proj5 },
+    { title: t['project6-title'], description: t['project6-desc'], image: proj6 },
+    { title: t['project7-title'], description: t['project7-desc'], image: proj7 },
+    { title: t['project8-title'], description: t['project8-desc'], image: proj8 },
+];
+const previews = await Promise.all(projects.map(({ image }) => (
+    getImage({ src: image, width: Math.min(image.width, 1440), format: 'webp' })
+)));
+---
+<Layout lang={lang}>
+    <section id="intro" class="gradient-background">
+        <div class="container d-flex flex-column align-items-center justify-content-center pt-5">
+            <h1 id="name" class="px-3 px-sm-5 pt-5 text-center" lang="en">I'm Qianrui Liu</h1>
+            <p id="occup" class="content py-4">{t.occup}</p>
+            <div id="summary" class="container row pb-3 pt-3">
+                <h2 id="summary-title" class="pb-2 pt-1" lang="en">Summary</h2>
+                <p class="content" id="summary-content"><RichText value={t['summary-content']} /></p>
+            </div>
+        </div>
+    </section>
+    <section id="edu">
+        <div class="container py-5">
+            <h2>{t['edu-h2']}</h2>
+            <div class="container">
+                <div class="row">
+                    <img src={wtuLogo} alt="" width="70" height="62" id="wtu-img" class="col-2 col-lg-1 img-fluid">
+                    <p id="edu-p" class="content pt-3 px-2 col-12 col-md-6"><RichText value={t['edu-p']} /></p>
+                    <p id="edu-year" class="content pt-3 col-12 col-md-3 col-lg-4">{t['edu-year']}</p>
+                </div>
+            </div>
+            <hr>
+            <section id="project-list" aria-labelledby="project-heading">
+                <h2 id="project-heading">{t['project-exp-h2']}</h2>
+                <div class="container py-3">
+                    <div class="row g-4">
+                        {projects.map(({ title, date, description, image }, index) => (
+                            <article class="col-lg-6">
+                                <h3 class="project-title">{title}</h3>
+                                {date && <p>{date}</p>}
+                                <ul>
+                                    {description.map((item) => <li><RichText value={item} /></li>)}
+                                </ul>
+                                <a class="project-preview" href={previews[index].src}
+                                    aria-label={`${t['view-image']} — ${title}`}>
+                                    <Image class="proj-img" src={image} alt={title}
+                                        width={Math.min(image.width, 768)} loading="lazy" />
+                                </a>
+                            </article>
+                        ))}
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+    <section id="skills">
+        <div class="container py-5">
+            <h2>{t['skills-h2']}</h2>
+            <ul class="skill-list">
+                {t['skills-list'].map((item) => <li><RichText value={item} /></li>)}
+            </ul>
+            <hr>
+            <h2>{t['awards-h2']}</h2>
+            <ul class="award-list">
+                {t['awards-list'].map((item) => <li><span><RichText value={item} /></span></li>)}
+            </ul>
+        </div>
+    </section>
+    <section id="other" class="pt-5 pb-3">
+        <div class="container pt-3">
+            <h2 id="about-me-h2" lang="en">About Me</h2>
+            <h3 id="hobbies-h2">{t['hobbies-h2']}</h3>
+            <ul class="list-unstyled row gap-3 my-5 justify-content-center">
+                {t.hobbies.map((hobby) => (
+                    <li class="card col-12 col-sm-5 col-lg-2"><div class="card-body">{hobby}</div></li>
+                ))}
+            </ul>
+            <hr>
+            <div class="d-flex flex-column align-items-center gap-4 py-5">
+                <h3 id="hello" lang="en">Nice to Meet You</h3>
+                <Image src={idPhoto} alt={t['name-logo']} id="my-photo" width={200} height={200} fit="cover" loading="lazy" />
+                <a href={locales[lang].contact} id="contact" class="btn btn-primary" lang="en">Contact Me</a>
+            </div>
+        </div>
+    </section>
+    <dialog id="project-image" aria-labelledby="image-title">
+        <div class="d-flex gap-3 align-items-center justify-content-between mb-3">
+            <h2 id="image-title" class="h5 m-0"></h2>
+            <form method="dialog">
+                <button type="submit" class="btn btn-outline-secondary" autofocus>{t['close-image']}</button>
+            </form>
+        </div>
+        <div id="image-preview"></div>
+    </dialog>
+    <script>
+        const dialog = document.querySelector<HTMLDialogElement>('#project-image')!;
+        const title = dialog.querySelector('#image-title')!;
+        const preview = dialog.querySelector('#image-preview')!;
+
+        for (const link of document.querySelectorAll<HTMLAnchorElement>('.project-preview')) {
+            link.addEventListener('click', (event) => {
+                if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+
+                event.preventDefault();
+                const image = new Image();
+                image.alt = link.querySelector('img')!.alt;
+                image.src = link.href;
+                title.textContent = image.alt;
+                preview.replaceChildren(image);
+                dialog.showModal();
+            });
+        }
+
+        dialog.addEventListener('click', (event) => {
+            if (event.target === dialog) dialog.close();
+        });
+    </script>
+</Layout>

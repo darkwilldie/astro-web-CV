@@ -1,0 +1,19 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { locales, type Locale } from '../data/locales';
+
+interface Props {
+    lang: Locale;
+}
+
+const { lang } = Astro.props;
+const { emailLabel } = locales[lang];
+---
+<Layout lang={lang} page="contact">
+    <section class="container py-5">
+        <h1 class="contact-heading" lang="en">Contact Me</h1>
+        <address class="p-4 mt-4 rounded bg-body-tertiary shadow-sm">
+            {emailLabel} <a href="mailto:darkwilldie99@gmail.com">darkwilldie99@gmail.com</a>
+        </address>
+    </section>
+</Layout>

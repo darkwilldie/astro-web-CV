@@ -1,83 +1,30 @@
 # My Resume Astro
 
-基于 Astro 构建的个人简历网站，包含项目经历、技能与奖项、多语言切换、深色模式和联系方式页面。
+基于 Astro 的三语个人简历网站，包含项目经历、技能与奖项、深色模式和邮箱联系页。
 
-## 项目内容
+| 语言 | 简历 | 联系 |
+| --- | --- | --- |
+| English | `/` | `/contact` |
+| 简体中文 | `/zh` | `/zh/contact` |
+| 日本語 | `/ja` | `/ja/contact` |
 
-- 首页（`/`）
-  - 个人简介（Summary）
-  - 教育背景
-  - 项目经历（含项目截图）
-  - 技能与奖项
-  - 兴趣爱好与联系方式入口
-- 联系页（`/contact`）
-  - 电话和邮箱信息
-- 交互能力
-  - 三语言切换（EN / CN / JP）
-  - 深色模式切换
-  - 项目图片点击放大
-
-## 技术栈
-
-- `Astro 5`
-- `Bootstrap 5`
-- `@fontsource`（本地字体）
-- `astro:assets` + `sharp`（图片优化）
-- `@vercel/analytics`、`@vercel/speed-insights`
-
-## 已做性能优化
-
-- 去除 `jQuery` 依赖，改为原生 DOM 实现交互逻辑（减少第三方 JS 依赖）。
-- 移除未使用的 `bootstrap-icons` 外链。
-- 将 Bootstrap CSS/JS 与字体从外部 CDN 改为本地依赖打包：
-  - 不再依赖 `jsdelivr` / `fonts.googleapis` / `fonts.gstatic` / `ajax.googleapis`。
-- 字体按实际使用收敛到必要权重（减少字体传输量）。
-- 仅在需要头部导航的页面加载 `bootstrap.js` 与 `index.js`（避免联系页加载无用脚本）。
-- 页面图片通过 `astro:assets` 构建为优化资源（如 WebP），并带懒加载属性。
-
-## 目录说明
-
-```text
-.
-├── public/
-│   ├── assets/translation/translation.json
-│   ├── index.js
-│   └── style.css
-├── src/
-│   ├── assets/images/
-│   ├── layouts/Layout.astro
-│   ├── pages/index.astro
-│   ├── pages/contact.astro
-│   ├── scripts/bootstrap.js
-│   └── styles/vendor.css
-└── package.json
-```
+翻译在 `src/data/translations.json` 中维护。Astro 在构建时生成六个 HTML 页面，并将图片转换为 WebP。Bootstrap、字体和页面脚本随站点构建。
 
 ## 本地运行
 
+使用 Node.js 24 和 `package.json` 指定的 pnpm 版本。
+
 ```bash
-pnpm install
+pnpm install --frozen-lockfile
 pnpm run dev
 ```
 
-常用命令：
+- `pnpm run check` 检查 Astro 和 TypeScript 类型。
+- `pnpm run build` 将静态站点构建到 `dist/`。
+- `pnpm run preview` 预览构建产物。
 
-- `pnpm run dev`：启动开发服务器
-- `pnpm run build`：构建到 `dist/`
-- `pnpm run preview`：本地预览构建产物
+## 部署
 
-## 部署（简要）
+在 Vercel 导入仓库并选择 Astro 框架。项目使用 `pnpm run build` 生成 `dist/`，由 `vercel.json` 设置 HTTP 安全响应头。
 
-### 方案一：Vercel（推荐）
-
-1. 将仓库推送到 GitHub / GitLab / Bitbucket。
-2. 在 Vercel 导入项目。
-3. 构建配置使用：
-   - Build Command: `pnpm run build`
-   - Output Directory: `dist`
-4. 点击 Deploy 完成发布。
-
-### 方案二：任意静态托管
-
-1. 本地执行 `pnpm run build`。
-2. 将 `dist/` 目录上传到静态托管平台（如 Netlify、Cloudflare Pages、GitHub Pages 等）。
+`astro.config.mjs` 中的 `site` 应指向当前可访问的正式域名，供 canonical 和多语言链接使用。

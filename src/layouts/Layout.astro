@@ -1,74 +1,108 @@
 ---
 import Analytics from '@vercel/analytics/astro';
 import SpeedInsights from '@vercel/speed-insights/astro';
+import { locales, translations, type Locale } from '../data/locales';
 import '../styles/vendor.css';
-const { showHeader = true, showFooter = true } = Astro.props;
----
-<!DOCTYPE html>
-<html lang="en">
+import '../styles/site.css';
 
+interface Props {
+    lang: Locale;
+    page?: 'home' | 'contact';
+}
+
+const { lang, page = 'home' } = Astro.props;
+const locale = locales[lang];
+const t = translations[lang];
+const title = page === 'home' ? t.title : locale.contactTitle;
+const languages = Object.entries(locales);
+const currentYear = new Date().getFullYear();
+const siteUrl = (path: string) => new URL(path, Astro.site);
+---
+<!doctype html>
+<html lang={lang} data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="title">My Resume</title>
-    <link rel="stylesheet" href="/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{title} | {t['name-logo']}</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="canonical" href={siteUrl(locale[page])}>
+    {languages.map(([code, language]) => (
+        <link rel="alternate" hreflang={code} href={siteUrl(language[page])}>
+    ))}
+    <link rel="alternate" hreflang="x-default" href={siteUrl(locales.en[page])}>
     <Analytics />
 </head>
-
 <body>
-    {showHeader &&
-    <nav class="navbar navbar-expand-lg navbar-light bg-light px-3 rounded shadow-sm">
-        <a id="name-logo" class="navbar-brand fw-bold" href="#">Qianrui Liu</a>
+    <canvas id="ambient-effects" aria-hidden="true"></canvas>
+    <nav class="navbar navbar-expand-lg px-3 rounded shadow-sm bg-body-tertiary">
+        <a id="name-logo" class="navbar-brand fw-bold" href={locale.home}>{lang === 'en' ? 'Qianrui Liu' : 'Liu Qianrui'}</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
-            aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+            aria-controls="mainNavbar" aria-expanded="false" aria-label={t['toggle-navigation']}>
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="mainNavbar">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                <li class="nav-item"><a class="nav-link" href="#intro" id="nav-intro">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="#edu" id="nav-edu">Education</a></li>
-                <li class="nav-item"><a class="nav-link" href="#project-list" id="nav-projects">Projects</a></li>
-                <li class="nav-item"><a class="nav-link" href="#skills" id="nav-skills">Skills & Awards</a></li>
-                <li class="nav-item"><a class="nav-link" href="#footer" id="nav-contact">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href={locale.home}>{t['nav-intro']}</a></li>
+                <li class="nav-item"><a class="nav-link" href={`${locale.home}#edu`}>{t['nav-edu']}</a></li>
+                <li class="nav-item"><a class="nav-link" href={`${locale.home}#project-list`}>{t['nav-projects']}</a></li>
+                <li class="nav-item"><a class="nav-link" href={`${locale.home}#skills`}>{t['nav-skills']}</a></li>
+                <li class="nav-item"><a class="nav-link" href={locale.contact} aria-current={page === 'contact' ? 'page' : undefined}>{t['nav-contact']}</a></li>
             </ul>
-            <div class="d-flex align-items-center gap-2">
-                <!-- 语言切换 -->
-                <div class="btn-group" role="group" aria-label="Language Switch">
-                    <button type="button" class="btn btn-outline-primary btn-sm" onclick="setLang('en')">EN</button>
-                    <button type="button" class="btn btn-outline-success btn-sm" onclick="setLang('zh')">CN</button>
-                    <button type="button" class="btn btn-outline-secondary btn-sm" onclick="setLang('jp')">JP</button>
+            <div class="site-controls d-flex align-items-center gap-2">
+                <div class="btn-group" role="group" aria-label={t['language-switch']}>
+                    {languages.map(([code, language]) => (
+                        <a class:list={['btn btn-outline-primary btn-sm', { active: code === lang }]}
+                            href={language[page]} lang={code} hreflang={code} aria-label={code === 'en' ? 'EN (English)' : undefined}
+                            aria-current={code === lang ? 'page' : undefined}>{language.shortLabel}</a>
+                    ))}
                 </div>
-                <!-- 夜间模式切换 -->
-                <button id="toggle-dark" class="btn btn-outline-secondary" title="Dark Mode">☾/☼</button>
+                <button id="toggle-dark" type="button" class="btn btn-outline-secondary btn-sm"
+                    aria-label={t['dark-mode']} aria-pressed="false" hidden>
+                    <span aria-hidden="true">☾</span>
+                </button>
             </div>
         </div>
     </nav>
-    }
     <main>
         <slot />
     </main>
-    {showFooter &&
-    <section id="footer" class="gradient-background">
+    <footer id="footer" class="gradient-background">
         <div class="container">
-            <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 border-top">
+            <div class="d-flex flex-wrap justify-content-between align-items-center py-3 border-top">
                 <div class="col-md-4 d-flex align-items-center">
-                    <a href="/"
-                        class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1" aria-label="Bootstrap">
-                        <svg class="bi" width="30" height="24" aria-hidden="true">
-                            <use xlink:href="#bootstrap"></use>
-                        </svg>
-                        <span id="footer-text" class="text-body-secondary">
-                            © 2025 Qianrui Liu
-                        </span>
+                    <a id="footer-text" class="mb-3 me-2 mb-md-0 text-decoration-none lh-1"
+                        href={locale.home} lang="en">
+                        © 2025–<span id="footer-year">{currentYear}</span> Qianrui Liu
                     </a>
                 </div>
-            </footer>
+            </div>
         </div>
-    </section>
-    }
-    {showHeader && <script src="../scripts/bootstrap.js"></script>}
-    {showHeader && <script is:inline src="/index.js" charset="UTF-8"></script>}
+    </footer>
     <SpeedInsights />
-</body>
+    <script>
+        import 'bootstrap/js/dist/collapse';
+        import { mountAmbientEffects } from '../scripts/ambient-effects';
 
+        const themeToggle = document.querySelector<HTMLButtonElement>('#toggle-dark')!;
+        const root = document.documentElement;
+        const setAmbientTheme = mountAmbientEffects(document.querySelector<HTMLCanvasElement>('#ambient-effects')!);
+        document.querySelector('#footer-year')!.textContent = String(new Date().getFullYear());
+
+        document.querySelector('nav')!.setAttribute('data-enhanced', '');
+        function applyTheme(dark: boolean) {
+            root.dataset.bsTheme = dark ? 'dark' : 'light';
+            setAmbientTheme(dark);
+            themeToggle.setAttribute('aria-pressed', String(dark));
+            themeToggle.firstElementChild!.textContent = dark ? '☀' : '☾';
+        }
+
+        applyTheme(localStorage.getItem('theme') === 'dark');
+        themeToggle.hidden = false;
+        themeToggle.addEventListener('click', () => {
+            const dark = root.dataset.bsTheme !== 'dark';
+            applyTheme(dark);
+            localStorage.setItem('theme', dark ? 'dark' : 'light');
+        });
+    </script>
+</body>
 </html>

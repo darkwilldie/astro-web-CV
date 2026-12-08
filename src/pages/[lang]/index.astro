@@ -1,0 +1,11 @@
+---
+import Resume from '../../components/Resume.astro';
+import { localizedPaths } from '../../data/locales';
+
+export function getStaticPaths() {
+    return localizedPaths.map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+const { lang } = Astro.props;
+---
+<Resume lang={lang} />

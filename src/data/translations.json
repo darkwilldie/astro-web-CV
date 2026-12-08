@@ -10,9 +10,37 @@
     "name": "I'm Qianrui Liu",
     "occup": "a programmer",
     "summary-title": "Summary",
-    "summary-content": "👋 I'm a 4th-year university student majoring in <span class=\"bold-text\">Data Science</span>. I have some experience in <span class=\"bold-text\">Deep Learning</span>, <span class=\"bold-text\">Web Development</span>, <span class=\"bold-text\">Data Analysis</span>, and related or unrelated fields🚀, but I am still learning and growing. Any advice or guidance is greatly appreciated!😊",
+    "summary-content": [
+      "👋 I'm a 4th-year university student majoring in ",
+      {
+        "kind": "strong",
+        "text": "Data Science"
+      },
+      ". I have some experience in ",
+      {
+        "kind": "strong",
+        "text": "Deep Learning"
+      },
+      ", ",
+      {
+        "kind": "strong",
+        "text": "Web Development"
+      },
+      ", ",
+      {
+        "kind": "strong",
+        "text": "Data Analysis"
+      },
+      ", and related or unrelated fields🚀, but I am still learning and growing. Any advice or guidance is greatly appreciated!😊"
+    ],
     "edu-h2": "Education",
-    "edu-p": "Senior at Wuhan Textile University <span id=\"edu-gpa\" class=\"has-dark\">GPA: 89.5/100 (Top 5% in major)</span>",
+    "edu-p": [
+      "Senior at Wuhan Textile University ",
+      {
+        "kind": "gpa",
+        "text": "GPA: 89.5/100 (Top 5% in major)"
+      }
+    ],
     "edu-year": "2022-2026",
     "project-exp-h2": "Project Experience",
     "project1-title": "Medical Image Segmentation Network Development",
@@ -21,7 +49,14 @@
       "Reproduced baseline and completed code implementation for the proposed idea (PyTorch, NumPy, Matplotlib, TensorBoardX).",
       "Refined innovative ideas through rigorous experimentation and optimization with a peer.",
       "Drafted parts of paper, published in IEEE Journal of Biomedical and Health Informatics (JBHI).",
-      "Open-source code published on GitHub: <a href=\"https://github.com/Biowust/SWMA-UNet\">https://github.com/Biowust/SWMA-UNet</a>"
+      [
+        "Open-source code published on GitHub: ",
+        {
+          "kind": "link",
+          "href": "https://github.com/Biowust/SWMA-UNet",
+          "text": "https://github.com/Biowust/SWMA-UNet"
+        }
+      ]
     ],
     "project2-title": "Multi-Omics Cell Mapping and Visualization",
     "project2-date": "July 2024 - April 2025",
@@ -40,7 +75,21 @@
     "project4-desc": [
       "Mastered Unity engine fundamentals and C# syntax for game development.",
       "Developed 2D & 3D games, covering scene construction, physics simulation, and UI design.",
-      "Applied skills to Create demo games to showcase abilities, available at: <a href=\"https://play.unity.com/en/games/4bdf643c-5ecf-404d-8e36-7bbc021cc40d/penguin-jump\">Demo1</a> and <a href=\"https://play.unity.com/en/games/d7827b9c-5e95-4e3e-adb4-2c2a01e081df/essential-pathway\">Demo2</a>."
+      [
+        "Applied skills to Create demo games to showcase abilities, available at: ",
+        {
+          "kind": "link",
+          "href": "https://play.unity.com/en/games/4bdf643c-5ecf-404d-8e36-7bbc021cc40d/penguin-jump",
+          "text": "Demo1"
+        },
+        " and ",
+        {
+          "kind": "link",
+          "href": "https://play.unity.com/en/games/d7827b9c-5e95-4e3e-adb4-2c2a01e081df/essential-pathway",
+          "text": "Demo2"
+        },
+        "."
+      ]
     ],
     "project5-title": "Big Data Analytics Tasks with Apache Spark",
     "project5-desc": [
@@ -74,23 +123,98 @@
     ],
     "awards-h2": "Pub, Awards and Certifications",
     "awards-list": [
-      "🎯 IELTS (Academic) 6.5 (L7.5 R7 W6 S6) <span class=\"date\">2025.06</span>",
-      "🎯 Japanese JLPT N1 148 <span class=\"date\">2024.07</span>",
-      "🎯 English CET-6 596 <span class=\"date\">2024.06</span>",
-      "🎯 TOEIC L&R 865 <span class=\"date\">2024.10</span>",
-      "<a href=\"https://ieeexplore.ieee.org/abstract/document/10817525\">📝 \"SWMA-UNet: Multi-Path Attention Network for Improved Medical Image Segmentation\", in IEEE JBHI</a> <span class=\"date\">2024.12</span>",
-      "🎓 Second-class Scholarship (5%) <span class=\"date\">2024.10</span>",
-      "🏆 Team Third Prize in Programming Ladder Competition <span class=\"date\">2023.11</span>",
-      "🎓 First-class Scholarship (1%) <span class=\"date\">2023.10</span>",
-      "🏆 Second Prize in University Student Algorithm Competition <span class=\"date\">2023.09</span>",
-      "🏆 Bronze Award in China Collegiate Programming Contest (CCPC) <span class=\"date\">2023.05</span>"
+      [
+        "🎯 IELTS (Academic) 6.5 (L7.5 R7 W6 S6) ",
+        {
+          "kind": "date",
+          "text": "2025.06"
+        }
+      ],
+      [
+        "🎯 Japanese JLPT N1 148 ",
+        {
+          "kind": "date",
+          "text": "2024.07"
+        }
+      ],
+      [
+        "🎯 English CET-6 596 ",
+        {
+          "kind": "date",
+          "text": "2024.06"
+        }
+      ],
+      [
+        "🎯 TOEIC L&R 865 ",
+        {
+          "kind": "date",
+          "text": "2024.10"
+        }
+      ],
+      [
+        {
+          "kind": "link",
+          "href": "https://ieeexplore.ieee.org/abstract/document/10817525",
+          "text": "📝 \"SWMA-UNet: Multi-Path Attention Network for Improved Medical Image Segmentation\", in IEEE JBHI"
+        },
+        " ",
+        {
+          "kind": "date",
+          "text": "2024.12"
+        }
+      ],
+      [
+        "🎓 Second-class Scholarship (5%) ",
+        {
+          "kind": "date",
+          "text": "2024.10"
+        }
+      ],
+      [
+        "🏆 Team Third Prize in Programming Ladder Competition ",
+        {
+          "kind": "date",
+          "text": "2023.11"
+        }
+      ],
+      [
+        "🎓 First-class Scholarship (1%) ",
+        {
+          "kind": "date",
+          "text": "2023.10"
+        }
+      ],
+      [
+        "🏆 Second Prize in University Student Algorithm Competition ",
+        {
+          "kind": "date",
+          "text": "2023.09"
+        }
+      ],
+      [
+        "🏆 Bronze Award in China Collegiate Programming Contest (CCPC) ",
+        {
+          "kind": "date",
+          "text": "2023.05"
+        }
+      ]
     ],
     "about-me-h2": "About Me",
     "hobbies-h2": "My Hobbies",
-    "hobbies": ["Anime/2.5D Project", "Travel", "Language Learning", "coding"],
+    "hobbies": [
+      "Anime/2.5D Project",
+      "Travel",
+      "Language Learning",
+      "coding"
+    ],
     "hello": "Nice to Meet You",
     "contact": "Contact Me",
-    "footer-text": "© 2025 Qianrui Liu"
+    "footer-text": "© 2025 Qianrui Liu",
+    "toggle-navigation": "Toggle navigation",
+    "language-switch": "Language",
+    "dark-mode": "Dark mode",
+    "view-image": "View image",
+    "close-image": "Close"
   },
   "zh": {
     "title": "简历",
@@ -103,9 +227,37 @@
     "name": "我是刘芊蕊",
     "occup": "一名程序员",
     "summary-title": "简介",
-    "summary-content": "👋 我是一名<span class=\"bold-text\">数据科学</span>专业的大四学生，在<span class=\"bold-text\">深度学习</span>、<span class=\"bold-text\">Web开发</span>、<span class=\"bold-text\">数据分析</span>等领域有一些经验🚀，但仍在不断学习和成长，请多多指教！😊",
+    "summary-content": [
+      "👋 我是一名",
+      {
+        "kind": "strong",
+        "text": "数据科学"
+      },
+      "专业的大四学生，在",
+      {
+        "kind": "strong",
+        "text": "深度学习"
+      },
+      "、",
+      {
+        "kind": "strong",
+        "text": "Web开发"
+      },
+      "、",
+      {
+        "kind": "strong",
+        "text": "数据分析"
+      },
+      "等领域有一些经验🚀，但仍在不断学习和成长，请多多指教！😊"
+    ],
     "edu-h2": "教育背景",
-    "edu-p": "武汉纺织大学 在读 <span id=\"edu-gpa\" class=\"has-dark\">GPA：89.5/100（专业前5%）</span>",
+    "edu-p": [
+      "武汉纺织大学 在读 ",
+      {
+        "kind": "gpa",
+        "text": "GPA：89.5/100（专业前5%）"
+      }
+    ],
     "edu-year": "2022-2026",
     "project-exp-h2": "项目经历",
     "project1-title": "医学图像分割网络开发",
@@ -114,7 +266,14 @@
       "复现基线并完成创新点的代码实现（PyTorch, NumPy, Matplotlib, TensorBoardX）。",
       "与一名同伴通过严格的实验和优化，完善了创新思路。",
       "撰写部分论文，三作发表于IEEE Journal of Biomedical and Health Informatics (JBHI)。",
-      "开源代码已发布在GitHub：<a href=\"https://github.com/Biowust/SWMA-UNet\">https://github.com/Biowust/SWMA-UNet</a>"
+      [
+        "开源代码已发布在GitHub：",
+        {
+          "kind": "link",
+          "href": "https://github.com/Biowust/SWMA-UNet",
+          "text": "https://github.com/Biowust/SWMA-UNet"
+        }
+      ]
     ],
     "project2-title": "多组学细胞映射与可视化",
     "project2-date": "2024年7月 - 2025年4月",
@@ -133,7 +292,21 @@
     "project4-desc": [
       "掌握了Unity引擎基础和C#游戏开发语法。",
       "开发了2D和3D游戏，涵盖了场景构建、物理模拟和UI设计。",
-      "应用技能创建了演示游戏以展示能力，可在以下地址查看：<a href=\"https://play.unity.com/en/games/4bdf643c-5ecf-404d-8e36-7bbc021cc40d/penguin-jump\">Demo1</a> 和 <a href=\"https://play.unity.com/en/games/d7827b9c-5e95-4e3e-adb4-2c2a01e081df/essential-pathway\">Demo2</a>."
+      [
+        "应用技能创建了演示游戏以展示能力，可在以下地址查看：",
+        {
+          "kind": "link",
+          "href": "https://play.unity.com/en/games/4bdf643c-5ecf-404d-8e36-7bbc021cc40d/penguin-jump",
+          "text": "Demo1"
+        },
+        " 和 ",
+        {
+          "kind": "link",
+          "href": "https://play.unity.com/en/games/d7827b9c-5e95-4e3e-adb4-2c2a01e081df/essential-pathway",
+          "text": "Demo2"
+        },
+        "."
+      ]
     ],
     "project5-title": "Apache Spark大数据分析",
     "project5-desc": [
@@ -167,25 +340,99 @@
     ],
     "awards-h2": "发表、奖项与证书",
     "awards-list": [
-      "🎯 雅思（学术类）6.5 (听7.5 读7 写6 说6) <span class=\"date\">2025.06</span>",
-      "🎯 日语JLPT N1 148 <span class=\"date\">2024.07</span>",
-      "🎯 英语六级 596 <span class=\"date\">2024.06</span>",
-      "🎯 托业L&R 865 <span class=\"date\">2024.10</span>",
-      "<a href=\"https://ieeexplore.ieee.org/abstract/document/10817525\">📝 《SWMA-UNet: 用于改进医学图像分割的多路径注意力网络》，发表于IEEE JBHI</a><span class=\"date\">2024.12</span>",
-      "🎓 二等奖学金 (5%) <span class=\"date\">2024.10</span>",
-      "🏆 团体程序设计天梯赛三等奖 <span class=\"date\">2023.11</span>",
-      "🎓 一等奖学金 (1%) <span class=\"date\">2023.10</span>",
-      "🏆 大学生算法竞赛二等奖 <span class=\"date\">2023.09</span>",
-      "🏆 湖北省中国大学生程序设计竞赛（CCPC）铜奖 <span class=\"date\">2023.05</span>"
+      [
+        "🎯 雅思（学术类）6.5 (听7.5 读7 写6 说6) ",
+        {
+          "kind": "date",
+          "text": "2025.06"
+        }
+      ],
+      [
+        "🎯 日语JLPT N1 148 ",
+        {
+          "kind": "date",
+          "text": "2024.07"
+        }
+      ],
+      [
+        "🎯 英语六级 596 ",
+        {
+          "kind": "date",
+          "text": "2024.06"
+        }
+      ],
+      [
+        "🎯 托业L&R 865 ",
+        {
+          "kind": "date",
+          "text": "2024.10"
+        }
+      ],
+      [
+        {
+          "kind": "link",
+          "href": "https://ieeexplore.ieee.org/abstract/document/10817525",
+          "text": "📝 《SWMA-UNet: 用于改进医学图像分割的多路径注意力网络》，发表于IEEE JBHI"
+        },
+        {
+          "kind": "date",
+          "text": "2024.12"
+        }
+      ],
+      [
+        "🎓 二等奖学金 (5%) ",
+        {
+          "kind": "date",
+          "text": "2024.10"
+        }
+      ],
+      [
+        "🏆 团体程序设计天梯赛三等奖 ",
+        {
+          "kind": "date",
+          "text": "2023.11"
+        }
+      ],
+      [
+        "🎓 一等奖学金 (1%) ",
+        {
+          "kind": "date",
+          "text": "2023.10"
+        }
+      ],
+      [
+        "🏆 大学生算法竞赛二等奖 ",
+        {
+          "kind": "date",
+          "text": "2023.09"
+        }
+      ],
+      [
+        "🏆 湖北省中国大学生程序设计竞赛（CCPC）铜奖 ",
+        {
+          "kind": "date",
+          "text": "2023.05"
+        }
+      ]
     ],
     "about-me-h2": "关于我",
     "hobbies-h2": "爱好",
-    "hobbies": ["动漫/2.5次元企划", "旅行", "语言学习", "编程"],
+    "hobbies": [
+      "动漫/2.5次元企划",
+      "旅行",
+      "语言学习",
+      "编程"
+    ],
     "hello": "很高兴认识你",
     "contact": "联系我",
-    "footer-text": "© 2025 刘芊蕊"
+    "footer-text": "© 2025 刘芊蕊",
+    "toggle-navigation": "展开或收起导航",
+    "language-switch": "语言",
+    "dark-mode": "深色模式",
+    "view-image": "查看图片",
+    "close-image": "关闭"
   },
-  "jp": {
+  "ja": {
     "title": "履歴書",
     "name-logo": "Liu Qianrui",
     "nav-intro": "ホーム",
@@ -196,9 +443,37 @@
     "name": "Liu Qianrui（リュー　チェンルイ）です",
     "occup": "プログラマー",
     "summary-title": "概要",
-    "summary-content": "👋 <span class=\"bold-text\">データサイエンス</span>を専攻する大学4年生です。🚀<span class=\"bold-text\">ディープラーニング</span>や<span class=\"bold-text\">ウェブ開発</span>、<span class=\"bold-text\">データ分析</span>などの分野に少し経験がありますが、まだ未熟で日々勉強中です。ご指導いただけますと幸いです！😊",
+    "summary-content": [
+      "👋 ",
+      {
+        "kind": "strong",
+        "text": "データサイエンス"
+      },
+      "を専攻する大学4年生です。🚀",
+      {
+        "kind": "strong",
+        "text": "ディープラーニング"
+      },
+      "や",
+      {
+        "kind": "strong",
+        "text": "ウェブ開発"
+      },
+      "、",
+      {
+        "kind": "strong",
+        "text": "データ分析"
+      },
+      "などの分野に少し経験がありますが、まだ未熟で日々勉強中です。ご指導いただけますと幸いです！😊"
+    ],
     "edu-h2": "学歴",
-    "edu-p": "武漢紡織大学 在籍 <span id=\"edu-gpa\" class=\"has-dark\">GPA：89.5/100（学科上位5%）</span>",
+    "edu-p": [
+      "武漢紡織大学 在籍 ",
+      {
+        "kind": "gpa",
+        "text": "GPA：89.5/100（学科上位5%）"
+      }
+    ],
     "edu-year": "2022-2026",
     "project-exp-h2": "プロジェクト経験",
     "project1-title": "医療画像セグメンテーションネットワークの開発",
@@ -207,7 +482,14 @@
       "ベースラインを再現し、アイデアのコード実装を完了（PyTorch、NumPy、Matplotlib、TensorBoardX）。",
       "仲間との厳密な実験と最適化を通じて革新的なアイデアを洗練。",
       "論文の一部を執筆し、IEEE Journal of Biomedical and Health Informatics (JBHI) に掲載。",
-      "オープンソースコードはGitHubで公開：<a href=\"https://github.com/Biowust/SWMA-UNet\">https://github.com/Biowust/SWMA-UNet</a>"
+      [
+        "オープンソースコードはGitHubで公開：",
+        {
+          "kind": "link",
+          "href": "https://github.com/Biowust/SWMA-UNet",
+          "text": "https://github.com/Biowust/SWMA-UNet"
+        }
+      ]
     ],
     "project2-title": "マルチオミクス細胞マッピングと可視化",
     "project2-date": "2024年7月 - 2025年4月",
@@ -226,7 +508,21 @@
     "project4-desc": [
       "Unityエンジンの基礎とゲーム開発用のC#構文を習得しました。",
       "シーン構築、物理シミュレーション、UIデザインをカバーする2Dおよび3Dゲームを開発しました。",
-      "スキルを応用して、能力を示すためのデモゲームを作成しました。デモは<a href=\"https://play.unity.com/en/games/4bdf643c-5ecf-404d-8e36-7bbc021cc40d/penguin-jump\">Demo1</a> および <a href=\"https://play.unity.com/en/games/d7827b9c-5e95-4e3e-adb4-2c2a01e081df/essential-pathway\">Demo2</a>でご覧いただけます。"
+      [
+        "スキルを応用して、能力を示すためのデモゲームを作成しました。デモは",
+        {
+          "kind": "link",
+          "href": "https://play.unity.com/en/games/4bdf643c-5ecf-404d-8e36-7bbc021cc40d/penguin-jump",
+          "text": "Demo1"
+        },
+        " および ",
+        {
+          "kind": "link",
+          "href": "https://play.unity.com/en/games/d7827b9c-5e95-4e3e-adb4-2c2a01e081df/essential-pathway",
+          "text": "Demo2"
+        },
+        "でご覧いただけます。"
+      ]
     ],
     "project5-title": "Apache Sparkによる大規模データ分析",
     "project5-desc": [
@@ -260,16 +556,81 @@
     ],
     "awards-h2": "受賞・資格等",
     "awards-list": [
-      "🎯 IELTS（Academic）6.5 (L7.5 R7 W6 S6) <span class=\"date\">2025.06</span>",
-      "🎯 日本語能力試験 N1 148点 <span class=\"date\">2024.07</span>",
-      "🎯 英語CET-6 596点 <span class=\"date\">2024.06</span>",
-      "🎯 TOEIC L&R 865点 <span class=\"date\">2024.10</span>",
-      "<a href=\"https://ieeexplore.ieee.org/abstract/document/10817525\">📝 「SWMA-UNet: 改良された医療画像セグメンテーションのためのマルチパスアテンションネットワーク」、IEEE JBHIにて</a> <span class=\"date\">2024.12</span>",
-      "🎓 二等奨学金 (5%) <span class=\"date\">2024.10</span>",
-      "🏆 プログラミングラダーコンペティション団体三等賞 <span class=\"date\">2023.11</span>",
-      "🎓 一等奨学金 (1%) <span class=\"date\">2023.10</span>",
-      "🏆 大学生アルゴリズムコンペティション二等賞 <span class=\"date\">2023.09</span>",
-      "🏆 湖北省中国大学生プログラミングコンテスト（CCPC）銅賞 <span class=\"date\">2023.05</span>"
+      [
+        "🎯 IELTS（Academic）6.5 (L7.5 R7 W6 S6) ",
+        {
+          "kind": "date",
+          "text": "2025.06"
+        }
+      ],
+      [
+        "🎯 日本語能力試験 N1 148点 ",
+        {
+          "kind": "date",
+          "text": "2024.07"
+        }
+      ],
+      [
+        "🎯 英語CET-6 596点 ",
+        {
+          "kind": "date",
+          "text": "2024.06"
+        }
+      ],
+      [
+        "🎯 TOEIC L&R 865点 ",
+        {
+          "kind": "date",
+          "text": "2024.10"
+        }
+      ],
+      [
+        {
+          "kind": "link",
+          "href": "https://ieeexplore.ieee.org/abstract/document/10817525",
+          "text": "📝 「SWMA-UNet: 改良された医療画像セグメンテーションのためのマルチパスアテンションネットワーク」、IEEE JBHIにて"
+        },
+        " ",
+        {
+          "kind": "date",
+          "text": "2024.12"
+        }
+      ],
+      [
+        "🎓 二等奨学金 (5%) ",
+        {
+          "kind": "date",
+          "text": "2024.10"
+        }
+      ],
+      [
+        "🏆 プログラミングラダーコンペティション団体三等賞 ",
+        {
+          "kind": "date",
+          "text": "2023.11"
+        }
+      ],
+      [
+        "🎓 一等奨学金 (1%) ",
+        {
+          "kind": "date",
+          "text": "2023.10"
+        }
+      ],
+      [
+        "🏆 大学生アルゴリズムコンペティション二等賞 ",
+        {
+          "kind": "date",
+          "text": "2023.09"
+        }
+      ],
+      [
+        "🏆 湖北省中国大学生プログラミングコンテスト（CCPC）銅賞 ",
+        {
+          "kind": "date",
+          "text": "2023.05"
+        }
+      ]
     ],
     "about-me-h2": "私について",
     "hobbies-h2": "趣味",
@@ -281,6 +642,11 @@
     ],
     "hello": "はじめまして",
     "contact": "連絡先",
-    "footer-text": "© 2025 Liu Qianrui"
+    "footer-text": "© 2025 Liu Qianrui",
+    "toggle-navigation": "ナビゲーションの切り替え",
+    "language-switch": "言語",
+    "dark-mode": "ダークモード",
+    "view-image": "画像を表示",
+    "close-image": "閉じる"
   }
 }
