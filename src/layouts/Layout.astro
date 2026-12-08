@@ -15,6 +15,7 @@ const locale = locales[lang];
 const t = translations[lang];
 const title = page === 'home' ? t.title : locale.contactTitle;
 const languages = Object.entries(locales);
+const currentYear = new Date().getFullYear();
 const siteUrl = (path: string) => new URL(path, Astro.site);
 ---
 <!doctype html>
@@ -32,6 +33,7 @@ const siteUrl = (path: string) => new URL(path, Astro.site);
     <Analytics />
 </head>
 <body>
+    <canvas id="ambient-effects" aria-hidden="true"></canvas>
     <nav class="navbar navbar-expand-lg px-3 rounded shadow-sm bg-body-tertiary">
         <a id="name-logo" class="navbar-brand fw-bold" href={locale.home}>{t['name-logo']}</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
@@ -46,7 +48,7 @@ const siteUrl = (path: string) => new URL(path, Astro.site);
                 <li class="nav-item"><a class="nav-link" href={`${locale.home}#skills`}>{t['nav-skills']}</a></li>
                 <li class="nav-item"><a class="nav-link" href={locale.contact} aria-current={page === 'contact' ? 'page' : undefined}>{t['nav-contact']}</a></li>
             </ul>
-            <div class="d-flex align-items-center gap-2">
+            <div class="site-controls d-flex align-items-center gap-2">
                 <div class="btn-group" role="group" aria-label={t['language-switch']}>
                     {languages.map(([code, language]) => (
                         <a class:list={['btn btn-outline-primary btn-sm', { active: code === lang }]}
@@ -54,7 +56,7 @@ const siteUrl = (path: string) => new URL(path, Astro.site);
                             aria-current={code === lang ? 'page' : undefined}>{language.shortLabel}</a>
                     ))}
                 </div>
-                <button id="toggle-dark" type="button" class="btn btn-outline-secondary"
+                <button id="toggle-dark" type="button" class="btn btn-outline-secondary btn-sm"
                     aria-label={t['dark-mode']} aria-pressed="false" hidden>
                     <span aria-hidden="true">☾</span>
                 </button>
@@ -65,20 +67,31 @@ const siteUrl = (path: string) => new URL(path, Astro.site);
         <slot />
     </main>
     <footer id="footer" class="gradient-background">
-        <div class="container py-3">
-            <a class="text-decoration-none" href={locale.home}>{t['footer-text']}</a>
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-center py-3 border-top">
+                <div class="col-md-4 d-flex align-items-center">
+                    <a id="footer-text" class="mb-3 me-2 mb-md-0 text-decoration-none lh-1"
+                        href={locale.home} lang="en">
+                        © 2025–<span id="footer-year">{currentYear}</span> Qianrui Liu
+                    </a>
+                </div>
+            </div>
         </div>
     </footer>
     <SpeedInsights />
     <script>
         import 'bootstrap/js/dist/collapse';
+        import { mountAmbientEffects } from '../scripts/ambient-effects';
 
         const themeToggle = document.querySelector<HTMLButtonElement>('#toggle-dark')!;
         const root = document.documentElement;
+        const setAmbientTheme = mountAmbientEffects(document.querySelector<HTMLCanvasElement>('#ambient-effects')!);
+        document.querySelector('#footer-year')!.textContent = String(new Date().getFullYear());
 
         document.querySelector('nav')!.setAttribute('data-enhanced', '');
         function applyTheme(dark: boolean) {
             root.dataset.bsTheme = dark ? 'dark' : 'light';
+            setAmbientTheme(dark);
             themeToggle.setAttribute('aria-pressed', String(dark));
             themeToggle.firstElementChild!.textContent = dark ? '☀' : '☾';
         }
