@@ -8,40 +8,53 @@
     "nav-skills": "Skills & Awards",
     "nav-contact": "Contact",
     "name": "I'm Qianrui Liu",
-    "occup": "a programmer",
+    "occup": "a research student",
     "summary-title": "Summary",
     "summary-content": [
-      "👋 I'm a 4th-year university student majoring in ",
+      "👋 I’m currently a research student at ",
       {
         "kind": "strong",
-        "text": "Data Science"
+        "text": "Ochanomizu University"
       },
-      ". I have some experience in ",
+      ". My experience includes ",
       {
         "kind": "strong",
-        "text": "Deep Learning"
-      },
-      ", ",
-      {
-        "kind": "strong",
-        "text": "Web Development"
+        "text": "deep learning"
       },
       ", ",
       {
         "kind": "strong",
-        "text": "Data Analysis"
+        "text": "web development"
       },
-      ", and related or unrelated fields🚀, but I am still learning and growing. Any advice or guidance is greatly appreciated!😊"
+      ", and ",
+      {
+        "kind": "strong",
+        "text": "data analysis"
+      },
+      ". I’m still learning and always happy to hear feedback."
     ],
     "edu-h2": "Education",
-    "edu-p": [
-      "Senior at Wuhan Textile University ",
+    "education": [
       {
-        "kind": "gpa",
-        "text": "GPA: 89.5/100 (Top 5% in major)"
+        "logo": "ochanomizu",
+        "school": "Ochanomizu University",
+        "detail": "Faculty of Transdisciplinary Engineering · Research Student",
+        "date": "Oct 2026 – Mar 2027"
+      },
+      {
+        "logo": "ochanomizu",
+        "school": "Ochanomizu University",
+        "detail": "Graduate School of Humanities and Sciences · Master’s Program (upcoming)",
+        "date": "Apr 2027 – Mar 2029"
+      },
+      {
+        "logo": "wtu",
+        "school": "Wuhan Textile University",
+        "detail": "School of Computer Science and Artificial Intelligence · Bachelor’s in Data Science and Big Data Technology",
+        "date": "Sep 2022 – Jun 2026",
+        "gpa": "GPA: 89.5/100 (Top 5% in major)"
       }
     ],
-    "edu-year": "2022-2026",
     "project-exp-h2": "Project Experience",
     "project1-title": "Medical Image Segmentation Network Development",
     "project1-date": "June 2023 - July 2024",
@@ -225,15 +238,15 @@
     "nav-skills": "技能与奖项",
     "nav-contact": "联系方式",
     "name": "我是刘芊蕊",
-    "occup": "一名程序员",
+    "occup": "一名非学位研究生",
     "summary-title": "简介",
     "summary-content": [
-      "👋 我是一名",
+      "👋 我目前是",
       {
         "kind": "strong",
-        "text": "数据科学"
+        "text": "御茶水女子大学"
       },
-      "专业的大四学生，在",
+      "的非学位研究生。我有",
       {
         "kind": "strong",
         "text": "深度学习"
@@ -241,24 +254,37 @@
       "、",
       {
         "kind": "strong",
-        "text": "Web开发"
+        "text": "Web 开发"
       },
-      "、",
+      "和",
       {
         "kind": "strong",
         "text": "数据分析"
       },
-      "等领域有一些经验🚀，但仍在不断学习和成长，请多多指教！😊"
+      "方面的实践经验。我还在不断学习，也欢迎大家指教。"
     ],
     "edu-h2": "教育背景",
-    "edu-p": [
-      "武汉纺织大学 在读 ",
+    "education": [
       {
-        "kind": "gpa",
-        "text": "GPA：89.5/100（专业前5%）"
+        "logo": "ochanomizu",
+        "school": "御茶水女子大学",
+        "detail": "共创工学部 · 非学位研究生",
+        "date": "2026年10月 – 2027年3月"
+      },
+      {
+        "logo": "ochanomizu",
+        "school": "御茶水女子大学",
+        "detail": "人间文化创成科学研究科 · 修士课程（预计入学）",
+        "date": "2027年4月 – 2029年3月"
+      },
+      {
+        "logo": "wtu",
+        "school": "武汉纺织大学",
+        "detail": "计算机科学与人工智能学院 · 数据科学与大数据技术本科",
+        "date": "2022年9月 – 2026年6月",
+        "gpa": "GPA：89.5/100（专业前5%）"
       }
     ],
-    "edu-year": "2022-2026",
     "project-exp-h2": "项目经历",
     "project1-title": "医学图像分割网络开发",
     "project1-date": "2023年6月 - 2024年7月",
@@ -441,40 +467,53 @@
     "nav-skills": "スキルと受賞",
     "nav-contact": "連絡先",
     "name": "Liu Qianrui（リュー　チェンルイ）です",
-    "occup": "プログラマー",
+    "occup": "研究生",
     "summary-title": "概要",
     "summary-content": [
-      "👋 ",
+      "👋 現在、",
       {
         "kind": "strong",
-        "text": "データサイエンス"
+        "text": "お茶の水女子大学"
       },
-      "を専攻する大学4年生です。🚀",
+      "の研究生です。",
       {
         "kind": "strong",
         "text": "ディープラーニング"
       },
-      "や",
+      "、",
       {
         "kind": "strong",
-        "text": "ウェブ開発"
+        "text": "Web開発"
       },
       "、",
       {
         "kind": "strong",
         "text": "データ分析"
       },
-      "などの分野に少し経験がありますが、まだ未熟で日々勉強中です。ご指導いただけますと幸いです！😊"
+      "の経験があります。まだまだ勉強中ですので、どうぞよろしくお願いします。"
     ],
     "edu-h2": "学歴",
-    "edu-p": [
-      "武漢紡織大学 在籍 ",
+    "education": [
       {
-        "kind": "gpa",
-        "text": "GPA：89.5/100（学科上位5%）"
+        "logo": "ochanomizu",
+        "school": "お茶の水女子大学",
+        "detail": "共創工学部・研究生",
+        "date": "2026年10月 – 2027年3月"
+      },
+      {
+        "logo": "ochanomizu",
+        "school": "お茶の水女子大学",
+        "detail": "大学院人間文化創成科学研究科・博士前期課程（入学予定）",
+        "date": "2027年4月 – 2029年3月"
+      },
+      {
+        "logo": "wtu",
+        "school": "武漢紡織大学",
+        "detail": "コンピュータ科学・人工知能学部・データサイエンスおよびビッグデータ技術専攻（学士）",
+        "date": "2022年9月 – 2026年6月",
+        "gpa": "GPA：89.5/100（学科上位5%）"
       }
     ],
-    "edu-year": "2022-2026",
     "project-exp-h2": "プロジェクト経験",
     "project1-title": "医療画像セグメンテーションネットワークの開発",
     "project1-date": "2023年6月 - 2024年7月",

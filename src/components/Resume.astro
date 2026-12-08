@@ -13,6 +13,7 @@ import proj7 from '../assets/images/proj7.png';
 import proj8 from '../assets/images/proj8.png';
 import idPhoto from '../assets/images/ID_Photo.jpg';
 import wtuLogo from '../assets/images/wtu-logo.svg?url';
+import ochanomizuLogo from '../assets/images/ochanomizu-crest.svg?url';
 
 interface Props {
     lang: Locale;
@@ -20,6 +21,7 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = translations[lang];
+const educationLogos: Record<string, string> = { ochanomizu: ochanomizuLogo, wtu: wtuLogo };
 const projects = [
     { title: t['project1-title'], date: t['project1-date'], description: t['project1-desc'], image: proj1 },
     { title: t['project2-title'], date: t['project2-date'], description: t['project2-desc'], image: proj2 },
@@ -49,11 +51,17 @@ const previews = await Promise.all(projects.map(({ image }) => (
         <div class="container py-5">
             <h2>{t['edu-h2']}</h2>
             <div class="container">
-                <div class="row">
-                    <img src={wtuLogo} alt="" width="70" height="62" id="wtu-img" class="col-2 col-lg-1 img-fluid">
-                    <p id="edu-p" class="content pt-3 px-2 col-12 col-md-6"><RichText value={t['edu-p']} /></p>
-                    <p id="edu-year" class="content pt-3 col-12 col-md-3 col-lg-4">{t['edu-year']}</p>
-                </div>
+                {t.education.map(({ logo, school, detail, date, gpa }) => (
+                    <div class="row">
+                        <img src={educationLogos[logo]} alt="" width="70" height="62" class:list={['edu-logo col-2 col-lg-1 img-fluid', { 'edu-logo-crest': logo === 'ochanomizu' }]}>
+                        <p class="content pt-3 px-2 col-12 col-md-6">
+                            {school}
+                            <span class="edu-detail">{detail}</span>
+                            {gpa && <span class="edu-gpa">{gpa}</span>}
+                        </p>
+                        <p class="edu-year content pt-3 col-12 col-md pe-0">{date}</p>
+                    </div>
+                ))}
             </div>
             <hr>
             <section id="project-list" aria-labelledby="project-heading">
