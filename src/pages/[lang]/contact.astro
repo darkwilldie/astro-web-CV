@@ -1,0 +1,11 @@
+---
+import Contact from '../../components/Contact.astro';
+import { localizedPaths } from '../../data/locales';
+
+export function getStaticPaths() {
+    return localizedPaths.map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+const { lang } = Astro.props;
+---
+<Contact lang={lang} />
