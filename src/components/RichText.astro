@@ -19,8 +19,6 @@ const { value } = Astro.props;
             return <a href={part.href}>{part.text}</a>;
         case 'strong':
             return <strong class="bold-text">{part.text}</strong>;
-        case 'gpa':
-            return <span id="edu-gpa">{part.text}</span>;
         case 'date':
             return <span class="date">{part.text}</span>;
     }
