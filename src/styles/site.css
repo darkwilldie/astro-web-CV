@@ -233,15 +233,10 @@ ul > li {
   text-align: center;
 }
 
-[data-bs-theme="light"] #about-me-h2 {
-  -webkit-text-stroke: 2px #8a392d;
-  paint-order: stroke fill;
-}
-
 #hello {
   font-family: "Playpen Sans Hebrew", cursive;
   font-size: 2.5rem;
-  color: #285350;
+  color: #b4ebe6;
   text-align: center;
 }
 

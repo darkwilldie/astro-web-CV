@@ -35,7 +35,7 @@ const siteUrl = (path: string) => new URL(path, Astro.site);
 <body>
     <canvas id="ambient-effects" aria-hidden="true"></canvas>
     <nav class="navbar navbar-expand-lg px-3 rounded shadow-sm bg-body-tertiary">
-        <a id="name-logo" class="navbar-brand fw-bold" href={locale.home}>{t['name-logo']}</a>
+        <a id="name-logo" class="navbar-brand fw-bold" href={locale.home}>{lang === 'en' ? 'Qianrui Liu' : 'Liu Qianrui'}</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
             aria-controls="mainNavbar" aria-expanded="false" aria-label={t['toggle-navigation']}>
             <span class="navbar-toggler-icon"></span>
