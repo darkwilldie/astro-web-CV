@@ -16,11 +16,6 @@
         "kind": "strong",
         "text": "Ochanomizu University"
       },
-      ". I graduated from Wuhan Textile University with a bachelor’s degree in ",
-      {
-        "kind": "strong",
-        "text": "Data Science and Big Data Technology"
-      },
       ". My experience includes ",
       {
         "kind": "strong",
@@ -36,7 +31,7 @@
         "kind": "strong",
         "text": "data analysis"
       },
-      "."
+      ". I’m still learning and always happy to hear feedback."
     ],
     "edu-h2": "Education",
     "education": [
@@ -251,12 +246,7 @@
         "kind": "strong",
         "text": "御茶水女子大学"
       },
-      "的非学位研究生，已从武汉纺织大学",
-      {
-        "kind": "strong",
-        "text": "数据科学与大数据技术"
-      },
-      "专业本科毕业。我有",
+      "的非学位研究生。我有",
       {
         "kind": "strong",
         "text": "深度学习"
@@ -271,7 +261,7 @@
         "kind": "strong",
         "text": "数据分析"
       },
-      "方面的实践经验。"
+      "方面的实践经验。我还在不断学习，也欢迎大家指教。"
     ],
     "edu-h2": "教育背景",
     "education": [
@@ -485,12 +475,7 @@
         "kind": "strong",
         "text": "お茶の水女子大学"
       },
-      "の研究生です。武漢紡織大学では",
-      {
-        "kind": "strong",
-        "text": "データサイエンス・ビッグデータ技術"
-      },
-      "を専攻し、学士号を取得しました。",
+      "の研究生です。",
       {
         "kind": "strong",
         "text": "ディープラーニング"
@@ -505,7 +490,7 @@
         "kind": "strong",
         "text": "データ分析"
       },
-      "の経験があります。"
+      "の経験があります。まだまだ勉強中ですので、どうぞよろしくお願いします。"
     ],
     "edu-h2": "学歴",
     "education": [

@@ -13,7 +13,7 @@ import proj7 from '../assets/images/proj7.png';
 import proj8 from '../assets/images/proj8.png';
 import idPhoto from '../assets/images/ID_Photo.jpg';
 import wtuLogo from '../assets/images/wtu-logo.svg?url';
-import ochanomizuLogo from '../assets/images/ochanomizu-crest.jpg?url';
+import ochanomizuLogo from '../assets/images/ochanomizu-crest.svg?url';
 
 interface Props {
     lang: Locale;
@@ -42,7 +42,7 @@ const previews = await Promise.all(projects.map(({ image }) => (
             <h1 id="name" class="px-3 px-sm-5 pt-5 text-center" lang="en">I'm Qianrui Liu</h1>
             <p id="occup" class="content py-4">{t.occup}</p>
             <div id="summary" class="container row pb-3 pt-3">
-                <h2 id="summary-title" class="pb-2 pt-1">{t['summary-title']}</h2>
+                <h2 id="summary-title" class="pb-2 pt-1" lang="en">Summary</h2>
                 <p class="content" id="summary-content"><RichText value={t['summary-content']} /></p>
             </div>
         </div>
@@ -59,7 +59,7 @@ const previews = await Promise.all(projects.map(({ image }) => (
                             <span class="edu-detail">{detail}</span>
                             {gpa && <span class="edu-gpa">{gpa}</span>}
                         </p>
-                        <p class="edu-year content pt-3 col-12 col-md-3 col-lg-4">{date}</p>
+                        <p class="edu-year content pt-3 col-12 col-md pe-0">{date}</p>
                     </div>
                 ))}
             </div>
