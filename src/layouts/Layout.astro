@@ -52,7 +52,7 @@ const siteUrl = (path: string) => new URL(path, Astro.site);
                 <div class="btn-group" role="group" aria-label={t['language-switch']}>
                     {languages.map(([code, language]) => (
                         <a class:list={['btn btn-outline-primary btn-sm', { active: code === lang }]}
-                            href={language[page]} lang={code} hreflang={code} aria-label={language.label}
+                            href={language[page]} lang={code} hreflang={code} aria-label={code === 'en' ? 'EN (English)' : undefined}
                             aria-current={code === lang ? 'page' : undefined}>{language.shortLabel}</a>
                     ))}
                 </div>
