@@ -43,7 +43,7 @@ const siteUrl = (path: string) => new URL(path, Astro.site);
         <div class="collapse navbar-collapse" id="mainNavbar">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                 <li class="nav-item"><a class="nav-link" href={locale.home}>{t['nav-intro']}</a></li>
-                <li class="nav-item"><a class="nav-link" href={`${locale.home}#edu`}>{t['nav-edu']}</a></li>
+                <li class="nav-item"><a class="nav-link" href={`${locale.home}#edu`}>{t['nav-experience']}</a></li>
                 <li class="nav-item"><a class="nav-link" href={`${locale.home}#project-list`}>{t['nav-projects']}</a></li>
                 <li class="nav-item"><a class="nav-link" href={`${locale.home}#skills`}>{t['nav-skills']}</a></li>
                 <li class="nav-item"><a class="nav-link" href={locale.contact} aria-current={page === 'contact' ? 'page' : undefined}>{t['nav-contact']}</a></li>
