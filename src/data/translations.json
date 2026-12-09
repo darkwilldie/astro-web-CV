@@ -48,6 +48,7 @@
         "date": "Apr 2027 – Mar 2029"
       },
       {
+        "logo": "dxc",
         "name": "DXC Technology (Wuhan) Ltd.",
         "detail": "Data Engineer",
         "description": "Contributed to software development for Japanese clients, including writing specifications, implementing features, and testing.",
@@ -284,6 +285,7 @@
         "date": "2027年4月 – 2029年3月"
       },
       {
+        "logo": "dxc",
         "name": "DXC Technology (Wuhan) Ltd.",
         "detail": "数据工程师",
         "description": "参与面向日本客户的软件开发，负责规格说明书编写、代码实现和测试。",
@@ -519,6 +521,7 @@
         "date": "2027年4月 – 2029年3月"
       },
       {
+        "logo": "dxc",
         "name": "DXC Technology (Wuhan) Ltd.",
         "detail": "データエンジニア",
         "description": "日本向けのソフトウェア開発に携わり、仕様書の作成、実装、テストを担当。",
