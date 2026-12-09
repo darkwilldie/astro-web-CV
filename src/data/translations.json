@@ -3,7 +3,7 @@
     "title": "My Resume",
     "name-logo": "Qianrui Liu",
     "nav-intro": "Home",
-    "nav-edu": "Education",
+    "nav-experience": "Experience",
     "nav-projects": "Projects",
     "nav-skills": "Skills & Awards",
     "nav-contact": "Contact",
@@ -33,23 +33,30 @@
       },
       ". I’m still learning and always happy to hear feedback."
     ],
-    "edu-h2": "Education",
-    "education": [
+    "experience-h2": "Experience",
+    "experience": [
       {
         "logo": "ochanomizu",
-        "school": "Ochanomizu University",
-        "detail": "Faculty of Transdisciplinary Engineering · Research Student",
+        "name": "Ochanomizu University",
+        "detail": "Faculty of Transdisciplinary Engineering, Department of Humanities Data Engineering · Research Student",
         "date": "Oct 2026 – Mar 2027"
       },
       {
         "logo": "ochanomizu",
-        "school": "Ochanomizu University",
-        "detail": "Graduate School of Humanities and Sciences · Master’s Program (upcoming)",
+        "name": "Ochanomizu University",
+        "detail": "Graduate School of Humanities and Sciences, Division of Advanced Sciences, Computer Science · Master’s Program (upcoming)",
         "date": "Apr 2027 – Mar 2029"
       },
       {
+        "logo": "dxc",
+        "name": "DXC Technology (Wuhan) Ltd.",
+        "detail": "Data Engineer",
+        "description": "Contributed to software development for Japanese clients, including writing specifications, implementing features, and testing.",
+        "date": "Nov 2025 – Oct 2026"
+      },
+      {
         "logo": "wtu",
-        "school": "Wuhan Textile University",
+        "name": "Wuhan Textile University",
         "detail": "School of Computer Science and Artificial Intelligence · Bachelor’s in Data Science and Big Data Technology",
         "date": "Sep 2022 – Jun 2026",
         "gpa": "GPA: 89.5/100 (Top 5% in major)"
@@ -233,7 +240,7 @@
     "title": "简历",
     "name-logo": "刘芊蕊",
     "nav-intro": "首页",
-    "nav-edu": "教育背景",
+    "nav-experience": "经历",
     "nav-projects": "项目经历",
     "nav-skills": "技能与奖项",
     "nav-contact": "联系方式",
@@ -263,23 +270,30 @@
       },
       "方面的实践经验。我还在不断学习，也欢迎大家指教。"
     ],
-    "edu-h2": "教育背景",
-    "education": [
+    "experience-h2": "经历",
+    "experience": [
       {
         "logo": "ochanomizu",
-        "school": "御茶水女子大学",
-        "detail": "共创工学部 · 非学位研究生",
+        "name": "御茶水女子大学",
+        "detail": "共创工学部 文化信息工学科 · 非学位研究生",
         "date": "2026年10月 – 2027年3月"
       },
       {
         "logo": "ochanomizu",
-        "school": "御茶水女子大学",
-        "detail": "人间文化创成科学研究科 · 修士课程（预计入学）",
+        "name": "御茶水女子大学",
+        "detail": "人间文化创成科学研究科 理学专攻 信息科学方向 · 修士课程（预计入学）",
         "date": "2027年4月 – 2029年3月"
       },
       {
+        "logo": "dxc",
+        "name": "DXC Technology (Wuhan) Ltd.",
+        "detail": "数据工程师",
+        "description": "参与面向日本客户的软件开发，负责规格说明书编写、代码实现和测试。",
+        "date": "2025年11月 – 2026年10月"
+      },
+      {
         "logo": "wtu",
-        "school": "武汉纺织大学",
+        "name": "武汉纺织大学",
         "detail": "计算机科学与人工智能学院 · 数据科学与大数据技术本科",
         "date": "2022年9月 – 2026年6月",
         "gpa": "GPA：89.5/100（专业前5%）"
@@ -462,7 +476,7 @@
     "title": "履歴書",
     "name-logo": "Liu Qianrui",
     "nav-intro": "ホーム",
-    "nav-edu": "学歴",
+    "nav-experience": "経歴",
     "nav-projects": "プロジェクト",
     "nav-skills": "スキルと受賞",
     "nav-contact": "連絡先",
@@ -492,23 +506,30 @@
       },
       "の経験があります。まだまだ勉強中ですので、どうぞよろしくお願いします。"
     ],
-    "edu-h2": "学歴",
-    "education": [
+    "experience-h2": "経歴",
+    "experience": [
       {
         "logo": "ochanomizu",
-        "school": "お茶の水女子大学",
-        "detail": "共創工学部・研究生",
+        "name": "お茶の水女子大学",
+        "detail": "共創工学部 文化情報工学科・研究生",
         "date": "2026年10月 – 2027年3月"
       },
       {
         "logo": "ochanomizu",
-        "school": "お茶の水女子大学",
-        "detail": "大学院人間文化創成科学研究科・博士前期課程（入学予定）",
+        "name": "お茶の水女子大学",
+        "detail": "人間文化創成科学研究科 理学専攻 情報科学コース・博士前期課程（入学予定）",
         "date": "2027年4月 – 2029年3月"
       },
       {
+        "logo": "dxc",
+        "name": "DXC Technology (Wuhan) Ltd.",
+        "detail": "データエンジニア",
+        "description": "日本向けのソフトウェア開発に携わり、仕様書の作成、実装、テストを担当。",
+        "date": "2025年11月 – 2026年10月"
+      },
+      {
         "logo": "wtu",
-        "school": "武漢紡織大学",
+        "name": "武漢紡織大学",
         "detail": "コンピュータ科学・人工知能学部・データサイエンスおよびビッグデータ技術専攻（学士）",
         "date": "2022年9月 – 2026年6月",
         "gpa": "GPA：89.5/100（学科上位5%）"
