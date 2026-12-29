@@ -13,7 +13,7 @@
   "dependencies": {
     "@fontsource/bad-script": "^5.2.8",
     "@fontsource/lato": "^5.2.7",
-    "@fontsource/playpen-sans-hebrew": "^5.2.4",
+    "@fontsource/playpen-sans-hebrew": "^6.0.0",
     "@fontsource/satisfy": "^5.2.7",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
