@@ -12,8 +12,8 @@ importers:
   .:
     dependencies:
       '@fontsource/bad-script':
-        specifier: ^5.2.8
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource/lato':
         specifier: ^5.2.7
         version: 5.3.1
@@ -302,8 +302,8 @@ packages:
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
-  '@fontsource/bad-script@5.3.1':
-    resolution: {integrity: sha512-JZKMkLSXZDz/13YDwObUh2IYeH52fsk9uAaXkyslY82/ycSGzp7bd2t/UU4sxM7tlXwefV7hdM9M/gqj3CG78g==}
+  '@fontsource/bad-script@6.0.0':
+    resolution: {integrity: sha512-gNPsjUcUDgwybXkuDnxww0YL6W4i2ekh26fGyvJJ7y7KS99BzJ38pNsDMj9xssPOPMJm9HwPQUB4hpmwcTFkdQ==}
 
   '@fontsource/lato@5.3.1':
     resolution: {integrity: sha512-3fCexcl0jgsXaKforqhq4OW8R+Fumi0hJMwQGFfbr6yOBWpKhv8HF5DeLnNMB2LKGbTnh8Mv2jvXIXSsEeZHGg==}
@@ -2086,7 +2086,7 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@fontsource/bad-script@5.3.1': {}
+  '@fontsource/bad-script@6.0.0': {}
 
   '@fontsource/lato@5.3.1': {}
 

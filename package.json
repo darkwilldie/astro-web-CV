@@ -11,7 +11,7 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@fontsource/bad-script": "^5.2.8",
+    "@fontsource/bad-script": "^6.0.0",
     "@fontsource/lato": "^5.2.7",
     "@fontsource/playpen-sans-hebrew": "^5.2.4",
     "@fontsource/satisfy": "^5.2.7",
