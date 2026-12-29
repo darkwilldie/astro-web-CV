@@ -18,8 +18,8 @@ importers:
         specifier: ^5.2.7
         version: 5.3.1
       '@fontsource/playpen-sans-hebrew':
-        specifier: ^5.2.4
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource/satisfy':
         specifier: ^5.2.7
         version: 5.3.1
@@ -308,8 +308,8 @@ packages:
   '@fontsource/lato@5.3.1':
     resolution: {integrity: sha512-3fCexcl0jgsXaKforqhq4OW8R+Fumi0hJMwQGFfbr6yOBWpKhv8HF5DeLnNMB2LKGbTnh8Mv2jvXIXSsEeZHGg==}
 
-  '@fontsource/playpen-sans-hebrew@5.3.1':
-    resolution: {integrity: sha512-oJZQRDKLpajYty86aiApMs4CRvDCrez/1HR8ADof6n4P2MEIYer9cWcIleUKn0dc3y5zG9KvQlHZwrnnB6S9Rw==}
+  '@fontsource/playpen-sans-hebrew@6.0.0':
+    resolution: {integrity: sha512-Lp7R5iwD3xlnVXK7d6qFIrv0ffNYx5lUzteFOvPU32V6xi/RBDjRZz7djPBHXGhdbkKdQO69fFPyPWvzHGZobw==}
 
   '@fontsource/satisfy@5.3.1':
     resolution: {integrity: sha512-cLohgqlxUpQFOnMAFgV8y700M82qcnDxCIqJfY/LgzlTKuqksV+jgs1pYarUv77SfL8sDMVTAVbvHIa1oIs8sg==}
@@ -2090,7 +2090,7 @@ snapshots:
 
   '@fontsource/lato@5.3.1': {}
 
-  '@fontsource/playpen-sans-hebrew@5.3.1': {}
+  '@fontsource/playpen-sans-hebrew@6.0.0': {}
 
   '@fontsource/satisfy@5.3.1': {}
 
